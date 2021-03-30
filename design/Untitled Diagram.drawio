@@ -1,1 +1,204 @@
-<mxfile host="app.diagrams.net" modified="2021-03-30T06:21:49.250Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.90 Safari/537.36" version="14.5.3" etag="_TAgUnhLWgAlfelRrifL" type="github"><diagram id="BoIEzobT2hVjT3jzYYsg">UzV2zq1wL0osyPDNT0nNUTV2VTV2LsrPL4GwciucU3NyVI0MMlNUjV1UjYwMgFjVyA2HrCFY1qAgsSg1rwSLBiADYTaQg2Y1AA==</diagram></mxfile>
+<mxfile host="app.diagrams.net" modified="2021-03-30T07:22:23.214Z" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.90 Safari/537.36" etag="xBMz34w6QITyG1sEt6Zw" version="14.5.3" type="github">
+  <diagram id="BoIEzobT2hVjT3jzYYsg" name="Page-1">
+    <mxGraphModel dx="2076" dy="1096" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qelZatYy5bxd8MBSQagW-1" value="- To be able to create a group with people/ to join a group" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="10" width="190" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-3" value="- To give a rating for the book once u r done&amp;nbsp;" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="50" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-4" value="- To be able to create a group with people/ to join a group" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="130" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-6" value="- To give a review for the book once u r done&amp;nbsp;" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="90" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-7" value="- To pick the next book a week before the book club meeting" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="180" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-8" value="- To access statistics about previous books the book club read.&lt;br&gt;Including most liked book,other people reviews" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="210" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-9" value="- Chat feature with the group" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="290" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-10" value="- On book club day we want to reveal other peoples ratings, as well as their reviews" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="320" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-11" value="- Some way to talk/interact with the group" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="370" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-12" value="- Show a due date of when book club/review will happen" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="410" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-13" value="- Show when the next book will be picked" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="450" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-14" value="- Create a profile for the user / be able to login&amp;nbsp;" style="text;html=1;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry y="500" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-7" target="qelZatYy5bxd8MBSQagW-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-16" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="20" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-17" value="&lt;font style=&quot;font-size: 20px&quot;&gt;Logical Decisions&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="660" y="35" width="190" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-18" value="" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="525" y="100" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-19" value="&lt;font style=&quot;font-size: 20px&quot;&gt;UI WIDGETS&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="125" width="190" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-20" target="qelZatYy5bxd8MBSQagW-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-20" value="My App" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="641" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-21" value="RootWidget&lt;br&gt;State:Authentication" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="641" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-23" value="LoginScreen" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="580" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-26" value="" style="endArrow=classic;html=1;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-21" target="qelZatYy5bxd8MBSQagW-23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="634" y="550" as="sourcePoint" />
+            <mxPoint x="734" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-27" value="Not logged in" style="edgeLabel;resizable=0;html=1;align=center;verticalAlign=middle;" connectable="0" vertex="1" parent="qelZatYy5bxd8MBSQagW-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-28" value="SingUp screen and create a profile" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="780" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-29" value="If user doesn&#39;t have an account" style="endArrow=classic;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-23" target="qelZatYy5bxd8MBSQagW-28">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="504" y="710" as="sourcePoint" />
+            <mxPoint x="554" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-31" value="Logged In&lt;br&gt;State: Whether the user&amp;nbsp; is in a group" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1004" y="610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-34" value="" style="endArrow=classic;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-21" target="qelZatYy5bxd8MBSQagW-31">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="784" y="520" as="sourcePoint" />
+            <mxPoint x="834" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-35" value="Join/ Create group screen" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="894" y="830" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-36" value="Group screen" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1704" y="900" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-37" value="User not in a group" style="endArrow=classic;html=1;entryX=0.564;entryY=0.01;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-31" target="qelZatYy5bxd8MBSQagW-35">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="894" y="570" as="sourcePoint" />
+            <mxPoint x="944" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-40" value="User in a group" style="endArrow=classic;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-31" target="qelZatYy5bxd8MBSQagW-36">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1054" y="590" as="sourcePoint" />
+            <mxPoint x="1104" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-41" value="Join screen" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="784" y="980" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-42" value="Create screen" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1074" y="980" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-43" value="User wants &lt;br&gt;to join group" style="endArrow=classic;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.432;exitY=1.015;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-35" target="qelZatYy5bxd8MBSQagW-41">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="794" y="750" as="sourcePoint" />
+            <mxPoint x="844" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-44" value="User wants &lt;br&gt;to create group" style="endArrow=classic;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-35" target="qelZatYy5bxd8MBSQagW-42">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="894" y="770" as="sourcePoint" />
+            <mxPoint x="944" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-45" target="qelZatYy5bxd8MBSQagW-46">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1374" y="1330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-45" value="Finished current book" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1314" y="1140" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-46" value="Gives rating&lt;br&gt;and review for book" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1314" y="1330" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-47" value="" style="endArrow=classic;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-36" target="qelZatYy5bxd8MBSQagW-45">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1524" y="670" as="sourcePoint" />
+            <mxPoint x="1274" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-49" value="Display current book&lt;br&gt;due date, and next&lt;br&gt;book" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1514" y="1150" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-54" value="" style="endArrow=classic;html=1;entryX=0.226;entryY=0.062;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-36" target="qelZatYy5bxd8MBSQagW-49">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1614" y="750" as="sourcePoint" />
+            <mxPoint x="1664" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-55" value="Chat screen" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1752" y="1190" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-56" value="" style="endArrow=classic;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-36" target="qelZatYy5bxd8MBSQagW-55">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1454" y="610" as="sourcePoint" />
+            <mxPoint x="1744" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-57" value="Previous books&lt;br&gt;and their content" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1974" y="1220" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-58" value="" style="endArrow=classic;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-36" target="qelZatYy5bxd8MBSQagW-57">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1454" y="610" as="sourcePoint" />
+            <mxPoint x="2004" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-59" value="Display other peoples&amp;nbsp;&lt;br&gt;reviews and ratings&lt;br&gt;at specific time" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2134" y="1139" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-60" value="" style="endArrow=classic;html=1;entryX=0.033;entryY=0.242;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-36" target="qelZatYy5bxd8MBSQagW-59">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="2104" y="660" as="sourcePoint" />
+            <mxPoint x="2154" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-61" value="Next book/or when it will be picked" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2354" y="1070" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-62" value="" style="endArrow=classic;html=1;entryX=0.005;entryY=0.39;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="qelZatYy5bxd8MBSQagW-36" target="qelZatYy5bxd8MBSQagW-61">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1764" y="980" as="sourcePoint" />
+            <mxPoint x="2149.62" y="1156.62" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-63" value="- NOTIFICATION SCHEDULED WHENEVER NEW BOOK IS PICKED. &lt;br&gt;WILL BE SCHEDULED TO BE SENT TO ALL MEMBERS 24 hours before book club happens&lt;span style=&quot;color: rgba(0 , 0 , 0 , 0) ; font-family: monospace ; font-size: 0px&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22endArrow%3Dclassic%3Bhtml%3D1%3BentryX%3D0.033%3BentryY%3D0.242%3BentryDx%3D0%3BentryDy%3D0%3BentryPerimeter%3D0%3BexitX%3D0.5%3BexitY%3D1%3BexitDx%3D0%3BexitDy%3D0%3B%22%20edge%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20width%3D%2250%22%20height%3D%2250%22%20relative%3D%221%22%20as%3D%22geometry%22%3E%3CmxPoint%20x%3D%221950%22%20y%3D%22900%22%20as%3D%22sourcePoint%22%2F%3E%3CmxPoint%20x%3D%222335.62%22%20y%3D%221076.62%22%20as%3D%22targetPoint%22%2F%3E%3C%2FmxGeometry%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;&lt;span style=&quot;color: rgba(0 , 0 , 0 , 0) ; font-family: monospace ; font-size: 0px&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22endArrow%3Dclassic%3Bhtml%3D1%3BentryX%3D0.033%3BentryY%3D0.242%3BentryDx%3D0%3BentryDy%3D0%3BentryPerimeter%3D0%3BexitX%3D0.5%3BexitY%3D1%3BexitDx%3D0%3BexitDy%3D0%3B%22%20edge%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20width%3D%2250%22%20height%3D%2250%22%20relative%3D%221%22%20as%3D%22geometry%22%3E%3CmxPoint%20x%3D%221950%22%20y%3D%22900%22%20as%3D%22sourcePoint%22%2F%3E%3CmxPoint%20x%3D%222335.62%22%20y%3D%221076.62%22%20as%3D%22targetPoint%22%2F%3E%3C%2FmxGeometry%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1910" y="770" width="400" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qelZatYy5bxd8MBSQagW-65" value="- Schedule a notification to be sent to the next person to pick the book" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1910" y="840" width="390" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
