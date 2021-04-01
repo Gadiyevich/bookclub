@@ -4,6 +4,12 @@ import 'package:book_club/states/currentUser.dart';
 import 'package:book_club/widgets/ourContainer.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:flutter_signin_button/flutter_signin_button.dart';
+
+enum LoginType {
+  email,
+  google,
+}
 
 class OurLoginForm extends StatefulWidget {
   @override
@@ -14,20 +20,37 @@ class _OurLoginFormState extends State<OurLoginForm> {
   TextEditingController _emailController = TextEditingController();
   TextEditingController _passwordController = TextEditingController();
 
-  void _loginUser(String email, String password, BuildContext context) async {
+  void _loginUser(
+      {@required LoginType type,
+      String email,
+      String password,
+      BuildContext context}) async {
     CurrentUser _currentUser = Provider.of<CurrentUser>(context, listen: false);
 
     try {
-      if (await _currentUser.loginUser(email, password)) {
+      String _returnString;
+
+      switch (type) {
+        case LoginType.email:
+          _returnString =
+              await _currentUser.loginUserWithEmail(email, password);
+          break;
+        case LoginType.google:
+          _returnString = await _currentUser.loginUserWithGoogle();
+          break;
+        default:
+      }
+
+      if (_returnString == "Success")
         Navigator.of(context).push(
           MaterialPageRoute(
             builder: (context) => HomeScreen(),
           ),
         );
-      } else {
+      else {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            content: Text("Incorrect Login info! Please try again."),
+            content: Text(_returnString),
             duration: Duration(seconds: 3),
           ),
         );
@@ -79,7 +102,10 @@ class _OurLoginFormState extends State<OurLoginForm> {
           ElevatedButton(
             onPressed: () {
               _loginUser(
-                  _emailController.text, _passwordController.text, context);
+                  type: LoginType.email,
+                  email: _emailController.text,
+                  password: _passwordController.text,
+                  context: context);
             },
             child: Padding(
               padding: EdgeInsets.symmetric(horizontal: 100),
@@ -101,6 +127,12 @@ class _OurLoginFormState extends State<OurLoginForm> {
               );
             },
             child: Text("Don't have an account? Sign Up here."),
+          ),
+          SignInButton(
+            Buttons.Google,
+            onPressed: () {
+              _loginUser(type: LoginType.google, context: context);
+            },
           ),
         ],
       ),

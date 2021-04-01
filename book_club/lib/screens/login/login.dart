@@ -13,11 +13,8 @@ class OurLogin extends StatelessWidget {
               padding: EdgeInsets.all(20.0),
               children: <Widget>[
                 Padding(
-                  padding: EdgeInsets.all(40.0),
+                  padding: EdgeInsets.all(30.0),
                   child: Image.asset("assets/book.png"),
-                ),
-                SizedBox(
-                  height: 20.0,
                 ),
                 OurLoginForm(),
               ],
