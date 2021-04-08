@@ -12,6 +12,36 @@ class CurrentUser extends ChangeNotifier {
 
   final FirebaseAuth _auth = FirebaseAuth.instance;
 
+  Future<String> onStartup() async {
+    String retVal = "error";
+
+    try {
+      User _firebaseUser = _auth.currentUser;
+      _uid = _firebaseUser.uid;
+      _email = _firebaseUser.email;
+      retVal = 'success';
+    } catch (e) {
+      print(e);
+    }
+
+    return retVal;
+  }
+
+  Future<String> signOut() async {
+    String retVal = "error";
+
+    try {
+      await _auth.signOut();
+      _uid = null;
+      _email = null;
+      retVal = 'success';
+    } catch (e) {
+      print(e);
+    }
+
+    return retVal;
+  }
+
   Future<String> signUpUser(String email, String password) async {
     String retVal = "Error";
 

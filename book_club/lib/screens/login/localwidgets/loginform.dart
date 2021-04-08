@@ -41,13 +41,15 @@ class _OurLoginFormState extends State<OurLoginForm> {
         default:
       }
 
-      if (_returnString == "Success")
-        Navigator.of(context).push(
+      if (_returnString == "Success") {
+        Navigator.pushAndRemoveUntil(
+          context,
           MaterialPageRoute(
             builder: (context) => HomeScreen(),
           ),
+          (route) => false,
         );
-      else {
+      } else {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text(_returnString),
